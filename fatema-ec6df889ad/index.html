@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A gift for Fatema · FonoonGraphics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#7a2830;--ink2:#503228;--paper:#fdf9f5;--line:rgba(122,40,48,.25)}
+@media (prefers-color-scheme:dark){:root{--paper:#fdf9f5}}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink2);background:linear-gradient(135deg,#fbe3c8 0%,#f5c9a8 35%,#f8dfb0 65%,#e8ebd0 100%) fixed;min-height:100vh}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:680px;margin:0 auto;padding:28px 18px 60px}
+.card{background:rgba(255,252,249,.88);border:1px solid var(--line);border-radius:22px;padding:26px 20px;margin-bottom:22px;backdrop-filter:blur(4px)}
+.script{font-family:'Dancing Script',cursive;color:var(--ink)}
+h1{font-family:'Dancing Script',cursive;font-weight:700;color:var(--ink);font-size:46px;margin:0;text-align:center;line-height:1.1}
+.sub{text-align:center;margin:6px 0 0;font-size:15px}
+.cover{display:block;width:100%;max-width:420px;margin:18px auto 0;border-radius:14px;box-shadow:0 8px 30px rgba(122,40,48,.18)}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
+.item{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line)}.item:first-of-type{border-top:0}
+.th{flex:0 0 74px;height:74px;border-radius:12px;border:1px solid var(--line);overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
+.th.dark{background:#3b2a35}.th img{max-width:100%;max-height:100%;object-fit:cover}.th.fit img{object-fit:contain;padding:6px}
+.meta{flex:1;min-width:0}.meta b{display:block;color:var(--ink);font-size:15px}.meta span{font-size:13px;opacity:.85}
+.btn{display:inline-block;text-align:center;appearance:none;border:0;background:var(--ink);color:#fff;font:600 13px Inter,sans-serif;padding:10px 14px;border-radius:999px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.all{display:block;text-align:center;width:100%;padding:15px;font-size:16px;margin-top:16px}
+.note{font-size:12.5px;opacity:.8;text-align:center;margin-top:12px}
+.msg{white-space:pre-line;font-size:15px;line-height:1.6;margin:0}
+.foot{text-align:center;margin-top:10px}.foot .script{font-size:30px}
+#status{min-height:18px;text-align:center;font-size:13px;margin-top:8px}
+[hidden]{display:none!important}
+#ov{position:fixed;inset:0;background:rgba(40,25,40,.96);z-index:50;display:flex;flex-direction:column}
+.ovbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;color:#fff}
+.ovbody{flex:1;overflow:auto;padding:12px;text-align:center;color:#eee;font-size:13px}
+.ovbody img{max-width:100%;max-height:72vh;border-radius:12px;padding:10px}
+</style></head>
+<body><div class="wrap">
+<div class="card">
+<p class="script" style="text-align:center;font-size:30px;margin:0">a gift for</p>
+<h1 dir="rtl" lang="ar" style="font-size:64px;margin-top:4px">فاطمة</h1>
+<p class="sub">Your name in Arabic calligraphy, from FonoonGraphics</p>
+<img class="cover" src="files/00_Gift_Cover.png" alt="Gift cover for Fatema">
+</div>
+
+<div class="card"><h2>Your files</h2><div id="list"></div>
+<a class="btn all" id="zipbtn" href="Fatema_Gift.zip" download>Download everything (.zip)</a>
+<div id="status" role="status"></div>
+<p class="note">Tap Download to save a file. If it doesn't start, tap Open and press and hold the image to save it.</p></div>
+
+<div class="card"><h2>A note for you</h2>
+<p class="msg">Salaam Fatema 🤍
+
+Thank you for being the first to comment on our post. Your name in Arabic calligraphy is a gift from us.
+
+Use the black or white PNG on cards, labels, gift tags and packaging. The SVG scales to any size without losing quality. The warm watercolor backgrounds work as a phone wallpaper or a social post.
+
+If you share it, please tag @fonoongraphics, we'd love to see it. Want other styles of your name? Just message us.</p>
+<div class="foot"><div class="script">with love, @fonoongraphics</div></div></div>
+</div>
+<script>
+const FILES=[
+["00_Gift_Cover.png","Gift cover","The card that came with your gift","fit",""],
+["01_Fatema_black_transparent.png","Black PNG","Transparent background · print, cards, labels, packaging","fit",""],
+["02_Fatema_white_transparent.png","White PNG","Transparent background · for dark or coloured backgrounds","fit","dark"],
+["03_Fatema_vector.svg","SVG vector","Any size, always sharp · banners, cutting machines","fit",""],
+["04_Fatema_warm_phone.png","Warm watercolor phone wallpaper","1080 × 1920","",""],
+["05_Fatema_warm_square.png","Warm watercolor square","2400 × 2400 · posts and frames","",""]];
+const list=document.getElementById('list'),st=document.getElementById('status');
+function say(t){st.textContent=t}
+let dl=null;
+const ov=document.createElement('div');ov.id='ov';ov.hidden=true;
+ov.innerHTML='<div class="ovbar"><b id="ovt"></b><button class="btn" id="ovx">Close</button></div><div class="ovbody"><img id="ovi" alt=""><p>Press and hold the image to save it to your phone.</p></div>';
+document.body.appendChild(ov);
+document.getElementById('ovx').onclick=()=>{ov.hidden=true;document.body.style.overflow=''};
+function openImg(f,t,dark){document.getElementById('ovt').textContent=t;const i=document.getElementById('ovi');i.style.background=dark?'#3b2a35':'#fff';i.src='files/'+f;ov.hidden=false;document.body.style.overflow='hidden'}
+async function saveBlob(name,blob,label){
+ if(dl){try{await dl.save({filename:name,data:blob});say('Saved '+label+' ✓');return}catch(e){if(e&&e.code==='declined'){say('No problem, nothing saved.');return}}}
+ try{const file=new File([blob],name,{type:blob.type});if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:label});say('Done ✓');return}}catch(e){if(e&&e.name==='AbortError'){say('Cancelled.');return}}
+ try{const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);say('Download started. If nothing happens, tap Open and press and hold the image.')}catch(e){say('Tap Open, then press and hold the image to save it.')}}
+function mime(f){return f.endsWith('.svg')?'image/svg+xml':'image/png'}
+FILES.forEach(([f,t,d,fit,dark])=>{
+ const row=document.createElement('div');row.className='item';
+ const th=document.createElement('div');th.className='th '+fit+' '+dark;const im=document.createElement('img');im.src='files/'+f;im.alt=t;th.appendChild(im);
+ const m=document.createElement('div');m.className='meta';const b=document.createElement('b');b.textContent=t;const s=document.createElement('span');s.textContent=d;m.append(b,s);
+ const col=document.createElement('div');col.style.display='flex';col.style.flexDirection='column';col.style.gap='6px';
+ const sv=document.createElement('a');sv.className='btn';sv.textContent='Download';sv.href='files/'+f;sv.setAttribute('download',f.replace(/^\d+_/,''));
+ const op=document.createElement('button');op.className='btn alt';op.textContent='Open';
+ op.onclick=()=>openImg(f,t,dark==='dark');
+ col.append(sv,op);row.append(th,m,col);list.appendChild(row)});
+(async()=>{try{dl=await claude.use('downloads')}catch(e){dl=null}})();
+</script></body></html>

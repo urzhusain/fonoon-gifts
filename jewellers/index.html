@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FonoonGraphics for Jewellers</title>
+<meta name="claude:search" content="A trade page for jewellers and laser makers offering Arabic name calligraphy files built to cut as one piece, with SVG and DXF in millimetres and a bail ring built in. Dark velvet and gold styling with pendant mock-ups, a gallery of names, two offers with prices, specs and a FAQ. Similar to a B2B product sheet or wholesale catalogue.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: elegant trade sheet, quiet and exact
+   IDEA: a jeweller's bench card: the file beside the finished piece
+   PICTURE: the cut-file plate next to the gold pendant on velvet
+   COLOUR and TYPE: velvet brown ground, warm gold, ivory; Cormorant Garamond + Jost
+   LAYOUT: full-bleed dark bands, one light band for offers, 1180px content */
+:root{color-scheme:dark;--bg:#241c19;--bg2:#2f2622;--ink:#f3ece2;--mute:#c4b7a6;--gold:#c9a15a;--gold2:#e4c88e;--line:#4a3d36;--ivory:#f7f2ea;--dark:#2b2320}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+a{color:var(--gold2)}.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--gold);color:#1d1613;font-weight:500;text-decoration:none}.btn.alt{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.brand{font-family:"Cormorant Garamond",serif;font-size:22px;letter-spacing:.02em;color:var(--gold2);margin-bottom:28px}
+.hero h1{font-size:clamp(36px,5.2vw,58px)}
+.hero p.lead{color:var(--mute);font-size:18px;max-width:34em;margin:18px 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative}
+.pair figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;aspect-ratio:1}
+.pair img{width:100%;height:100%;object-fit:cover;display:block}
+.pair figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+.pair .cap{display:flex;justify-content:space-between;gap:8px;grid-column:1/-1;font-size:13.5px;color:var(--mute)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <div class="brand">FonoonGraphics · for jewellers &amp; makers</div>
+   <h1>Arabic names that cut as one piece.</h1>
+   <p class="lead">Calligraphy files built for metal: every dot and letter joined into a single plate, a bail ring already in place, and a DXF that opens at real size in millimetres. Send it straight to your laser, waterjet or saw. No broken letters, no rework.</p>
+   <div class="ctas">
+    <a class="btn" href="#offers">See the two offers</a>
+    <a class="btn alt" href="#contact">Get one name free</a>
+   </div>
+  </div>
+  <div class="pair">
+   <figure><img src="img/noor_file.png" alt="Noor cut file: one closed plate with the name pierced through and a bail ring at the top"></figure>
+   <figure><img src="img/noor.jpg" alt="Noor pendant mock-up in gold on dark velvet"></figure>
+   <div class="cap"><span>The file you receive</span><span>The piece you cut (mock-up)</span></div>
+  </div>
+ </div>
+</header>
+
+<style>
+.why{background:var(--bg2)}
+.why h2{font-size:clamp(30px,3.6vw,42px);max-width:20em}
+.pts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:34px}
+.pts h3{font-size:23px;color:var(--gold2);margin-bottom:8px}.pts p{margin:0;color:var(--mute)}
+@media(max-width:900px){.pts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.pts{grid-template-columns:1fr}}
+</style>
+<section class="band why">
+ <div class="wrap">
+  <h2>Most Arabic name files fall apart on the cutting bed. Ours don't.</h2>
+  <div class="pts">
+   <div><h3>Every piece joined</h3><p>Dots and loose strokes are tied in with fine 0.35&nbsp;mm bridges, so the name comes off the sheet as one plate.</p></div>
+   <div><h3>Bail ring built in</h3><p>A 3.4&nbsp;mm ring with a 1.6&nbsp;mm hole is part of the outline. Add a jump ring and it's ready for a chain.</p></div>
+   <div><h3>Real-size DXF</h3><p>Drawn in millimetres as closed polylines. It opens at the correct size in LightBurn, CorelDRAW, Rhino or AutoCAD.</p></div>
+   <div><h3>Spelling checked</h3><p>Every name's Arabic spelling is checked before we deliver it, and you approve a proof before the final files.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.gal h2{font-size:clamp(30px,3.6vw,42px)}
+.gal .top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.gal .top p{margin:0;color:var(--mute)}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-color:var(--line) transparent}
+.track figure{flex:0 0 clamp(200px,24vw,270px);margin:0;scroll-snap-align:start}
+.track img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;display:block}
+.track figcaption{font-size:14px;color:var(--mute);margin-top:7px}
+.nav{display:flex;gap:8px}.nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:none;color:var(--gold2);font-size:20px;cursor:pointer}
+</style>
+<section class="band gal" id="gallery">
+ <div class="wrap">
+  <div class="top">
+   <div><h2>Names ready now</h2><p>Teardrop and heart plates; filigree versions where the name suits an open frame. Mock-ups shown.</p></div>
+   <div class="nav"><button id="prev" aria-label="Previous">‹</button><button id="next" aria-label="Next">›</button></div>
+  </div>
+  <div class="track" id="track"></div>
+ </div>
+</section>
+
+<style>
+.offers{background:var(--ivory);color:var(--dark)}
+.offers h2{font-size:clamp(30px,3.6vw,42px)}.offers .sub{color:#6b5d52;max-width:44em;margin:10px 0 30px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:#fff;border:1px solid #e6dccd;border-radius:16px;padding:28px}
+.card h3{font-size:30px}.price{font-family:"Cormorant Garamond",serif;font-size:44px;color:#8a6a2f;margin:10px 0 2px;white-space:nowrap}
+.price small{font-family:Jost,sans-serif;font-size:15px;color:#6b5d52}
+.card ul{padding-left:20px;margin:16px 0 0}.card li{margin:6px 0}
+.card .note{font-size:14px;color:#6b5d52;margin-top:14px}
+.tiers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.tiers div{border:1px solid #e6dccd;border-radius:12px;padding:12px 14px}.tiers b{display:block;font-size:14px;color:#6b5d52;font-weight:500}
+.tiers span{font-family:"Cormorant Garamond",serif;font-size:32px;color:#8a6a2f;white-space:nowrap}
+@media(max-width:760px){.cards{grid-template-columns:1fr}}
+</style>
+<section class="band offers" id="offers">
+ <div class="wrap">
+  <h2>Two ways to work with us</h2>
+  <p class="sub">Buy the pack once and cut the names your customers ask for most, or send us new names as orders come in. Many studios do both.</p>
+  <div class="cards">
+   <div class="card">
+    <h3>Jewellers' Name Pack</h3>
+    <div class="price">$49 <small>launch price · later $99</small></div>
+    <ul>
+     <li>Every one-piece name in our range, pierced and filigree versions</li>
+     <li>SVG + DXF (mm) + PNG preview for each name</li>
+     <li>Free updates as the pack grows towards 50 popular names</li>
+     <li>Production licence: make and sell unlimited physical pieces</li>
+    </ul>
+    <p class="note">Files are for your studio only and can't be shared or resold as files.</p>
+   </div>
+   <div class="card">
+    <h3>Jeweller Plan</h3>
+    <div class="tiers">
+     <div><b>Per name</b><span>$15</span></div>
+     <div><b>Monthly, 5 names</b><span>$59</span></div>
+    </div>
+    <ul>
+     <li>New names on request: proof in 24 hours, final files within 48</li>
+     <li>Teardrop or heart plate, pierced or filigree</li>
+     <li>Same one-piece build, bail ring and mm DXF</li>
+     <li>Extra names on the monthly plan $12 each</li>
+    </ul>
+    <p class="note">Same production licence as the pack.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.how h2{font-size:clamp(28px,3.2vw,38px);margin-bottom:18px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;padding:14px 0 14px 52px;position:relative;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:20px}
+table{width:100%;border-collapse:collapse}td{padding:11px 0;border-top:1px solid var(--line);vertical-align:top}td:first-child{color:var(--mute);width:42%;padding-right:12px}
+@media(max-width:760px){.how{grid-template-columns:1fr}}
+</style>
+<section class="band">
+ <div class="wrap how">
+  <div>
+   <h2>How an order works</h2>
+   <ol class="steps">
+    <li>Send the name in English or Arabic, and the shape you want.</li>
+    <li>We send a proof within 24 hours. You approve it or ask for a change.</li>
+    <li>You receive the SVG, DXF and PNG within 48 hours, ready to cut.</li>
+   </ol>
+  </div>
+  <div>
+   <h2>File specs</h2>
+   <table>
+    <tr><td>Formats</td><td>SVG, DXF (R2010), PNG preview</td></tr>
+    <tr><td>Units</td><td>Millimetres; pendant about 30–40 mm tall, scales freely</td></tr>
+    <tr><td>Geometry</td><td>Closed outlines, one plate, no overlaps</td></tr>
+    <tr><td>Bridges</td><td>0.35 mm at standard size; thicker on request</td></tr>
+    <tr><td>Bail ring</td><td>3.4 mm outer, 1.6 mm hole</td></tr>
+    <tr><td>Suits</td><td>Fibre laser, waterjet, CNC, hand saw-piercing, or extrude for 3D casting</td></tr>
+   </table>
+  </div>
+ </div>
+</section>
+
+<style>
+.faq{background:var(--bg2)}.faq h2{font-size:clamp(28px,3.2vw,38px);margin-bottom:12px}
+details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:500;min-height:30px}details p{color:var(--mute);margin:8px 0 0;max-width:62em}
+</style>
+<section class="band faq">
+ <div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>Can I cut these in gold, silver or brass?</summary><p>Yes. The files are plain outlines, so any sheet metal works. For thin sheet or very small pendants, ask for thicker bridges and we'll adjust the file.</p></details>
+  <details><summary>What can I do with the files?</summary><p>Make and sell as many physical pieces as you like. You can't share, resell or give away the files themselves.</p></details>
+  <details><summary>Can I try before I buy?</summary><p>Yes. Send us one name and we'll make it for you free, so you can test it on your own machine.</p></details>
+  <details><summary>Do you also sell to customers directly?</summary><p>Our designs for personal use are in our Etsy shop. This page is for studios that make and sell jewellery.</p></details>
+ </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.contact h2{font-size:clamp(32px,4vw,46px)}.contact p{color:var(--mute)}
+.lines div{padding:12px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.lines b{font-weight:400;color:var(--mute)}
+footer{padding:22px max(5vw,16px);color:var(--mute);font-size:13.5px;border-top:1px solid var(--line)}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Send us one name. We'll make it free.</h2>
+   <p>Tell us the name and the shape, and we'll send a cut-ready file so you can test it on your own machine before you decide.</p>
+  </div>
+  <div class="lines">
+   <div><b>Email</b><a href="mailto:fonoongraphics@gmail.com">fonoongraphics@gmail.com</a></div>
+   <div><b>Instagram</b><a href="https://www.instagram.com/fonoongraphics/">@fonoongraphics</a></div>
+   <div><b>Etsy shop</b><a href="https://www.etsy.com/shop/FonoonGraphicsStudio">FonoonGraphicsStudio</a></div>
+  </div>
+ </div>
+</section>
+<footer>© FonoonGraphics. Arabic calligraphy designs delivered as digital files. Pendant images are mock-ups.</footer>
+
+<script>
+{
+ const names=[["zainab","Zainab"],["hasan","Hasan"],["noor_filigree","Noor · filigree"],["aaliyah","Aaliyah"],["fatima","Fatima"],["muhammad","Muhammad"],["muhammad_filigree","Muhammad · filigree"],["ruqaiyah","Ruqaiyah"],["sakina","Sakina"],["zahra","Zahra"],["inayah","Inayah"],["noor","Noor"]];
+ const t=document.getElementById('track');
+ t.innerHTML=names.map(([f,n])=>`<figure><img loading="lazy" src="img/${f}.jpg" alt="${n} pendant mock-up"><figcaption>${n}</figcaption></figure>`).join('');
+ const step=d=>{const w=t.firstElementChild.getBoundingClientRect().width+14;t.scrollBy({left:d*w,behavior:'smooth'})};
+ document.getElementById('prev').addEventListener('click',()=>step(-1));
+ document.getElementById('next').addEventListener('click',()=>step(1));
+ t.tabIndex=0;t.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+}
+</script>
+</body>
+</html>
